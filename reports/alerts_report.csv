@@ -1,0 +1,5 @@
+id,timestamp,source_ip,alert_type,description,source_file
+1,2023-11-14T22:13:20.600000+00:00,192.0.2.12,Sensitive Port Activity,Traffic observed to destination port 445,sample_traffic.pcap
+2,2023-11-14T22:13:23.600000+00:00,192.0.2.99,Possible Port Scan,15 distinct destination ports observed within 10 seconds,sample_traffic.pcap
+3,2023-11-14T22:13:20.600000+00:00,192.0.2.12,Sensitive Port Activity,Traffic observed to destination port 445,sample_traffic.pcap
+4,2023-11-14T22:13:23.600000+00:00,192.0.2.99,Possible Port Scan,15 distinct destination ports observed within 10 seconds,sample_traffic.pcap
