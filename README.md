@@ -32,7 +32,7 @@ Thresholds and ports can be changed in `config.py`.
 
 ```bash
 git clone https://github.com/mohityadav2410041-art/Advanced-packet-sniffer.git
-cd https://github.com/mohityadav2410041-art/Advanced-packet-sniffer.git
+cd Advanced-packet-sniffer
 python -m venv .venv
 ```
 
